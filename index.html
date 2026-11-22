@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UniSphere AI</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="./script.js" defer></script>
+</head>
+<body>
+
+    <div class="app-container">
+
+        <!-- SIDEBAR -->
+
+        <aside class="sidebar">
+
+            <h2 class="logo">UniSphere AI</h2>
+
+            <nav class="navigation">
+
+                <button class="nav-link active" data-page = "dashboard">
+                    Dashboard
+                </button>
+
+                <button class="nav-link" data-page="courses">
+                    My Courses
+                </button>
+
+                <button class="nav-link" data-page="labs">
+                    Practical Labs
+                </button>
+
+                <button class="nav-link" data-page="assessments">
+                    Assessments
+                </button>
+
+                <button class="nav-link" data-page="coding">
+                    Coding Playground
+                </button>
+
+
+            </nav>
+
+
+
+        </aside>
+
+
+        <!-- MAIN CONTENT -->
+
+        <main class="main-content">
+
+            <!-- TOP HEADER -->
+             <header class="topbar">
+
+                <h3 id="pageHeading">Dashboards</h3>
+
+                <div class="profile">
+                    <span>Dushyant Hasija</span>
+                    <div class="avatar">DH</div>
+
+                </div>
+             </header>
+
+
+
+             <!-- DASHBOARD PAGE -->
+              <section id="dashboard" class="page active">
+
+                <div class="page-content">
+
+                    <div class="welcome-section">
+
+                        <h1>Welcome to UniSphere AI! 👋 </h1>
+
+                        <p>
+                            Your Learning journey starts here.
+                        </p>
+
+                        <button id="exploreButton">
+                            Explore Courses
+                        </button>
+                    </div>
+
+                    <!-- STATISTICS -->
+                     <div class="stats-container">
+
+                        <div class="stat-card">
+                            <h4>Enrolled Courses</h4>
+                            <h2>06</h2>
+                        </div>
+
+                        <div class="stat-card">
+                            <h4>Pending Aseeseements</h4>
+                            <h2>03</h2>
+                        </div>
+
+                        <div class="stat-card">
+                            <h4>Learning Progress</h4>
+                            <h2>78%</h2>
+                        </div>
+
+                        <div class="stat-card">
+                            <h4>Average Score</h4>
+                            <h2>86.4</h2>
+                        </div>
+                        
+                     </div>
+                </div>
+              </section>
+
+
+              <!--COURSES PAGE -->
+              <section id="courses" class="page">
+                
+                <div class="page-content">
+
+                    <h1>My Courses</h1>
+
+                    <div class="content-card">
+                        <h3>Web Develpoment</h3>
+                        <p>Learn HTML, CSS and JavaScript.</p>
+                    </div>
+
+                    <div class="content-card">
+                        <h3>Python Programming</h3>
+                        <p>Learn Python Programming fundamentals.</p>
+                    </div>
+
+                </div>
+              </section>
+
+              <!-- PRACTICAL LABS PAGE -->
+              <section id="labs" class="page">
+                <div class="page-content">
+
+                    <h1>Practical Labs</h1>
+
+                    <div class="content-card">
+                        <h3>Availabe Experiments</h3>
+                        <p>Your practical experiments will appear here.</p>
+                    </div>
+                </div>
+                
+
+               </section>
+
+               <!-- ASSESSMENTS PAGE -->
+               <section id="assessments" class="page">
+
+                <div class="page-content">
+
+                    <h1>Assessments</h1>
+
+                    <div class="content-card">
+                        <h3>Upcoming Assessments</h3>
+                        <p>Your upcoming assessments will appera here.</p>
+                    </div>
+
+                </div>
+               </section>
+
+               <!-- CODING PLAYGROUND PAGE -->
+               <section id="coding" class="page">
+
+                <h1>Coding Playground</h1>
+                
+                <div class="content-card">
+
+                    <h3>Write Your Code</h3>
+                    <p>Your coding editor will be built here.</p>
+
+                </div>
+               </section>
+        </main>
+
+    </div>
+    
+</body>
+</html>
